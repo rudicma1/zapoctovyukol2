@@ -1,3 +1,3 @@
 # Marek Rudicky
   
-Hodnocení: V pořádku  
+Hodnocení: V pořádku, ale readme mělo obsahovat osobní číslo
